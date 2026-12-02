@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T16:38:32.0748550+01:00",
+  "title": "Design System: ExchangeHub",
+  "extensions": {
+    "colorMeta": {
+      "field-ink": {
+        "role": "neutral",
+        "displayName": "Field Ink",
+        "canonical": "#08090c",
+        "tonalRamp": [
+          "oklch(15% 0.007 270)",
+          "oklch(25% 0.007 270)",
+          "oklch(35% 0.007 270)",
+          "oklch(45% 0.007 270)",
+          "oklch(55% 0.007 270)",
+          "oklch(65% 0.007 270)",
+          "oklch(75% 0.007 270)",
+          "oklch(95% 0.007 270)"
+        ]
+      },
+      "field-panel": {
+        "role": "neutral",
+        "displayName": "Field Panel",
+        "canonical": "#111216",
+        "tonalRamp": [
+          "oklch(15% 0.008 274)",
+          "oklch(25% 0.008 274)",
+          "oklch(35% 0.008 274)",
+          "oklch(45% 0.008 274)",
+          "oklch(55% 0.008 274)",
+          "oklch(65% 0.008 274)",
+          "oklch(75% 0.008 274)",
+          "oklch(95% 0.008 274)"
+        ]
+      },
+      "field-raised": {
+        "role": "neutral",
+        "displayName": "Field Raised",
+        "canonical": "#14151a",
+        "tonalRamp": [
+          "oklch(15% 0.010 277)",
+          "oklch(25% 0.010 277)",
+          "oklch(35% 0.010 277)",
+          "oklch(45% 0.010 277)",
+          "oklch(55% 0.010 277)",
+          "oklch(65% 0.010 277)",
+          "oklch(75% 0.010 277)",
+          "oklch(95% 0.010 277)"
+        ]
+      },
+      "field-paper": {
+        "role": "neutral",
+        "displayName": "Field Paper",
+        "canonical": "#f3f3f4",
+        "tonalRamp": [
+          "oklch(15% 0.001 286)",
+          "oklch(25% 0.001 286)",
+          "oklch(35% 0.001 286)",
+          "oklch(45% 0.001 286)",
+          "oklch(55% 0.001 286)",
+          "oklch(65% 0.001 286)",
+          "oklch(75% 0.001 286)",
+          "oklch(95% 0.001 286)"
+        ]
+      },
+      "field-muted": {
+        "role": "neutral",
+        "displayName": "Field Muted",
+        "canonical": "#a4a5ad",
+        "tonalRamp": [
+          "oklch(15% 0.012 280)",
+          "oklch(25% 0.012 280)",
+          "oklch(35% 0.012 280)",
+          "oklch(45% 0.012 280)",
+          "oklch(55% 0.012 280)",
+          "oklch(65% 0.012 280)",
+          "oklch(75% 0.012 280)",
+          "oklch(95% 0.012 280)"
+        ]
+      },
+      "field-rule": {
+        "role": "neutral",
+        "displayName": "Field Rule",
+        "canonical": "#ffffff20",
+        "tonalRamp": [
+          "#ffffff10",
+          "#ffffff18",
+          "#ffffff20",
+          "#ffffff30",
+          "#ffffff40",
+          "#ffffff60",
+          "#ffffff80",
+          "#ffffffcc"
+        ]
+      },
+      "field-faint": {
+        "role": "neutral",
+        "displayName": "Field Faint",
+        "canonical": "#777982",
+        "tonalRamp": [
+          "oklch(15% 0.014 276)",
+          "oklch(25% 0.014 276)",
+          "oklch(35% 0.014 276)",
+          "oklch(45% 0.014 276)",
+          "oklch(55% 0.014 276)",
+          "oklch(65% 0.014 276)",
+          "oklch(75% 0.014 276)",
+          "oklch(95% 0.014 276)"
+        ]
+      },
+      "ember-vermilion": {
+        "role": "primary",
+        "displayName": "Ember Vermilion",
+        "canonical": "#ff6548",
+        "tonalRamp": [
+          "oklch(15% 0.194 33)",
+          "oklch(25% 0.194 33)",
+          "oklch(35% 0.194 33)",
+          "oklch(45% 0.194 33)",
+          "oklch(55% 0.194 33)",
+          "oklch(65% 0.194 33)",
+          "oklch(75% 0.194 33)",
+          "oklch(95% 0.194 33)"
+        ]
+      },
+      "ember-apricot": {
+        "role": "primary",
+        "displayName": "Ember Apricot",
+        "canonical": "#ffad52",
+        "tonalRamp": [
+          "oklch(15% 0.143 66)",
+          "oklch(25% 0.143 66)",
+          "oklch(35% 0.143 66)",
+          "oklch(45% 0.143 66)",
+          "oklch(55% 0.143 66)",
+          "oklch(65% 0.143 66)",
+          "oklch(75% 0.143 66)",
+          "oklch(95% 0.143 66)"
+        ]
+      },
+      "ember-berry": {
+        "role": "primary",
+        "displayName": "Ember Berry",
+        "canonical": "#d74691",
+        "tonalRamp": [
+          "oklch(15% 0.194 352)",
+          "oklch(25% 0.194 352)",
+          "oklch(35% 0.194 352)",
+          "oklch(45% 0.194 352)",
+          "oklch(55% 0.194 352)",
+          "oklch(65% 0.194 352)",
+          "oklch(75% 0.194 352)",
+          "oklch(95% 0.194 352)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Chapter Display",
+        "purpose": "Condensed page and section headings."
+      },
+      "body": {
+        "displayName": "Reading Body",
+        "purpose": "Readable copy, instructions, and form content."
+      },
+      "label": {
+        "displayName": "Guide Labels",
+        "purpose": "Navigation, compact metadata, and table headings."
+      }
+    },
+    "shadows": [
+      {
+        "name": "route-action-hover",
+        "value": "0 10px 24px #0008",
+        "purpose": "A restrained hover response for the primary homepage route action."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state-transition",
+        "value": "180ms ease-out",
+        "purpose": "Short color, transform, and shadow transitions for interactive states."
+      },
+      {
+        "name": "nav-marker-transition",
+        "value": "220ms ease-out",
+        "purpose": "Underline expansion for active and hovered navigation routes."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "575.98px"
+      },
+      {
+        "name": "tablet",
+        "value": "767.98px"
+      },
+      {
+        "name": "navigation-collapse",
+        "value": "991.98px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Route Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "High-priority route action; the exact Emberglass gradient is reserved for decisive actions.",
+      "html": "<a class=\"ds-route-action\" href=\"#\">Apply now <svg aria-hidden=\"true\" viewBox=\"0 0 16 16\"><path d=\"M3 8h10M8 3l5 5-5 5\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\"/></svg></a>",
+      "css": ".ds-route-action { display: inline-flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.2rem; border: 0; border-radius: 0.5rem; background: var(--emberglass); color: var(--field-ink); font-family: Barlow, sans-serif; font-weight: 700; text-decoration: none; transition: transform 180ms ease-out, box-shadow 180ms ease-out; } .ds-route-action:hover { color: var(--field-ink); box-shadow: 0 10px 24px #0008; transform: translateY(-2px); } .ds-route-action:focus-visible { outline: 2px solid var(--ember-apricot); outline-offset: 3px; } .ds-route-action:active { transform: translateY(0); } .ds-route-action svg { width: 1rem; height: 1rem; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "description": "A quieter action that remains legible without competing with the gradient primary.",
+      "html": "<button class=\"ds-button-secondary\" type=\"button\">Explore programmes</button>",
+      "css": ".ds-button-secondary { padding: 0.5rem 1rem; border: 1px solid #ffffff45; border-radius: 0.4rem; background: var(--field-raised); color: var(--field-paper); font-family: Barlow, sans-serif; font-weight: 600; transition: background-color 180ms ease-out, border-color 180ms ease-out, color 180ms ease-out; } .ds-button-secondary:hover { border-color: var(--ember-apricot); background: var(--field-panel); color: var(--field-paper); } .ds-button-secondary:focus-visible { outline: 2px solid var(--ember-apricot); outline-offset: 3px; } .ds-button-secondary:active { background: var(--field-ink); }"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "description": "Dark, quiet form control with clear placeholder and focus contrast.",
+      "html": "<label class=\"ds-field-label\" for=\"ds-email\">Email</label><input class=\"ds-field-input\" id=\"ds-email\" type=\"email\" placeholder=\"name@example.edu\">",
+      "css": ".ds-field-label { display: block; margin-bottom: 0.4rem; color: var(--field-paper); font-family: Barlow, sans-serif; font-size: 0.9rem; font-weight: 600; } .ds-field-input { width: 100%; padding: 0.55rem 0.75rem; border: 1px solid #ffffff35; border-radius: 0.4rem; background: var(--field-panel); color: var(--field-paper); font-family: Barlow, sans-serif; } .ds-field-input::placeholder { color: var(--field-muted); opacity: 1; } .ds-field-input:focus-visible { border-color: var(--ember-apricot); outline: 0; box-shadow: 0 0 0 0.2rem #ffad5240; }"
+    },
+    {
+      "name": "Chapter Navigation",
+      "kind": "nav",
+      "description": "Numbered route links that reveal the page sequence and mark the active route.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main\"><a class=\"ds-nav-brand\" href=\"#\">ExchangeHub</a><a class=\"ds-nav-link\" href=\"#\"><span>01</span> Programmes</a><a class=\"ds-nav-link ds-nav-link-active\" href=\"#\"><span>02</span> Partners</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 1.25rem; padding: 0.9rem 1rem; border-bottom: 1px solid var(--field-rule); background: var(--field-ink); font-family: Barlow, sans-serif; } .ds-nav-brand { margin-right: auto; color: var(--field-paper); font-family: 'Barlow Condensed', sans-serif; font-size: 1.55rem; font-weight: 700; text-decoration: none; } .ds-nav-link { position: relative; display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2.8rem; color: var(--field-muted); font-size: 0.9rem; text-decoration: none; } .ds-nav-link span { color: #777982; font-size: 0.72rem; font-variant-numeric: tabular-nums; } .ds-nav-link:hover, .ds-nav-link-active { color: var(--field-paper); } .ds-nav-link:focus-visible { outline: 2px solid var(--ember-apricot); outline-offset: 3px; } .ds-nav-link-active::after { position: absolute; right: 0; bottom: 0; left: 0; height: 2px; background: var(--emberglass); content: ''; }"
+    },
+    {
+      "name": "Responsive Tabs",
+      "kind": "custom",
+      "description": "Outlined tab controls that reflow to two columns on narrow screens while preserving a readable content panel.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\" aria-label=\"About ExchangeHub\"><button class=\"ds-tab ds-tab-active\" id=\"ds-history-tab\" type=\"button\" role=\"tab\" aria-selected=\"true\" aria-controls=\"ds-history\">History</button><button class=\"ds-tab\" id=\"ds-mission-tab\" type=\"button\" role=\"tab\" aria-selected=\"false\" aria-controls=\"ds-mission\">Mission</button></div><section class=\"ds-tab-panel\" id=\"ds-history\" role=\"tabpanel\" aria-labelledby=\"ds-history-tab\" tabindex=\"0\"><h3>From a handful of agreements to a network</h3><p>Clear context that remains comfortable to read at every viewport.</p></section>",
+      "css": ".ds-tabs { display: flex; flex-wrap: wrap; gap: 0.45rem; border-bottom: 1px solid var(--field-rule); } .ds-tab { min-height: 2.75rem; padding: 0.5rem 1rem; border: 1px solid transparent; border-radius: 0.4rem 0.4rem 0 0; background: transparent; color: var(--field-muted); font-family: Barlow, sans-serif; } .ds-tab:hover, .ds-tab-active { color: var(--field-paper); } .ds-tab-active { border-color: var(--field-rule) var(--field-rule) var(--field-panel); background: var(--field-panel); } .ds-tab:focus-visible, .ds-tab-panel:focus-visible { outline: 2px solid var(--ember-apricot); outline-offset: 3px; } .ds-tab-panel { padding: 2rem; border: 1px solid var(--field-rule); border-top: 0; border-radius: 0 0 0.6rem 0.6rem; background: var(--field-panel); color: var(--field-paper); } .ds-tab-panel h3 { margin: 0 0 0.75rem; font-family: 'Barlow Condensed', sans-serif; font-size: 1.5rem; } .ds-tab-panel p { margin: 0; color: var(--field-muted); line-height: 1.6; } @media (max-width: 575.98px) { .ds-tab { flex: 1 1 45%; width: 100%; } .ds-tab-panel { padding: 1rem; } }"
+    },
+    {
+      "name": "Information Card",
+      "kind": "card",
+      "description": "A flat information container for programme or partner details.",
+      "html": "<article class=\"ds-card\"><h3>Programme details</h3><p>Clear information on eligibility, timing, and the next step.</p></article>",
+      "css": ".ds-card { padding: 1.25rem; border: 1px solid var(--field-rule); border-radius: 0.65rem; background: var(--field-panel); color: var(--field-paper); font-family: Barlow, sans-serif; } .ds-card h3 { margin: 0 0 0.75rem; color: var(--field-paper); font-family: 'Barlow Condensed', sans-serif; font-size: 1.5rem; font-weight: 700; } .ds-card p { margin: 0; color: var(--field-muted); line-height: 1.6; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Exchange Field Manual",
+    "overview": "ExchangeHub should feel like a practical guide for a consequential journey, not a generic university brochure. A dark editorial canvas, concise chapter labels, fine rules, and orderly numbers make the path from programme discovery to application legible. Barlow Condensed gives headings a purposeful, signposted voice; Barlow keeps longer reading and form tasks calm.\n\nThe Emberglass accent is a deliberate route marker: its warm vermilion-to-apricot-to-berry sweep signals the primary action and a few moments of navigation emphasis. It sits against quiet, near-black surfaces so the action reads clearly without turning every page into a gradient display. Keep information, data, and body text on solid surfaces.",
+    "keyCharacteristics": [
+      "Editorial field-guide hierarchy with numbered navigation.",
+      "Dark, layered surfaces and fine, low-contrast rules.",
+      "Emberglass reserved for primary actions and selective route markers.",
+      "Clear, compact content with responsive stacking and visible keyboard focus."
+    ],
+    "rules": [
+      {
+        "name": "The Single Accent Family Rule",
+        "body": "Keep Emberglass as the only expressive accent family. Do not introduce unrelated bright colors for decoration or status styling.",
+        "section": "colors"
+      },
+      {
+        "name": "The Chapter Heading Rule",
+        "body": "Use Barlow Condensed for headings and keep body copy in Barlow; do not use display typography for long-form text.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-at-Rest Rule",
+        "body": "Keep cards and panels visually quiet at rest. Reserve lift and shadow for a clear interactive response.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use the exact Emberglass gradient and source it only from `ONLY READ FROM THIS\\nice-gradient-options.html`.",
+      "Do use solid, contrast-checked surfaces beneath text and data.",
+      "Do preserve clear focus indication and respect reduced-motion preferences.",
+      "Do use chapter numbers and tabular numerals when they improve scanning."
+    ],
+    "donts": [
+      "Don't use the Emberglass gradient for small text or dense data.",
+      "Don't introduce unrelated saturated accent families.",
+      "Don't add default shadows to every card or panel.",
+      "Don't replace the site's existing content or task flows with decorative UI."
+    ]
+  }
+}
