@@ -678,6 +678,10 @@ li {
   background-color: var(--ember-vermilion);
 }
 
+.field-site .form-switch .form-check-input:not(:checked) {
+  --bs-form-switch-bg: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='3' fill='%23f3f3f4'/></svg>");
+}
+
 .field-site .form-check-input:focus {
   border-color: var(--ember-apricot);
   box-shadow: 0 0 0 0.2rem #ffad5240;
@@ -816,16 +820,31 @@ li {
   color: var(--field-muted);
 }
 
-.dt-container .dt-paging .dt-paging-button {
-  border-color: var(--field-rule);
+.dt-container .dt-paging .dt-paging-button .page-link {
+  border-color: var(--field-rule) !important;
+  background: var(--field-panel) !important;
   color: var(--field-paper) !important;
 }
 
-.dt-container .dt-paging .dt-paging-button.current,
-.dt-container .dt-paging .dt-paging-button:hover {
+.dt-container .dt-paging .dt-paging-button:not(.active):not(.disabled) .page-link:hover {
   border-color: var(--ember-apricot) !important;
   background: var(--field-raised) !important;
   color: var(--field-paper) !important;
+}
+
+.dt-container .dt-paging .dt-paging-button.active .page-link,
+.dt-container .dt-paging .dt-paging-button.active .page-link:hover {
+  border-color: var(--ember-apricot) !important;
+  background: var(--field-raised) !important;
+  color: var(--field-paper) !important;
+}
+
+.dt-container .dt-paging .dt-paging-button.disabled .page-link,
+.dt-container .dt-paging .dt-paging-button.disabled .page-link:hover {
+  border-color: var(--field-rule) !important;
+  background: var(--field-panel) !important;
+  color: var(--field-muted) !important;
+  opacity: 1;
 }
 
 .site-footer {
