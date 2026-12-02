@@ -250,8 +250,7 @@ li {
 }
 
 .hero {
-  min-height: 28rem;
-  height: auto;
+  height: clamp(37.5rem, 48vw, 42.5rem);
   overflow: hidden;
   border: 1px solid var(--field-rule);
   border-radius: 0.75rem;
@@ -261,7 +260,7 @@ li {
 .hero .carousel-inner,
 .hero .carousel-item {
   height: 100%;
-  min-height: 28rem;
+  min-height: 0;
 }
 
 .hero .carousel-inner {
@@ -875,6 +874,12 @@ li {
   min-width: 2.8rem;
 }
 
+@media (max-width: 1199.98px) {
+  .hero {
+    height: clamp(31.5rem, 50vw, 37rem);
+  }
+}
+
 @media (max-width: 991.98px) {
   .field-nav .navbar-nav {
     gap: 0;
@@ -889,10 +894,8 @@ li {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .hero,
-  .hero .carousel-inner,
-  .hero .carousel-item {
-    min-height: 24rem;
+  .hero {
+    height: clamp(27rem, 51vw, 32rem);
   }
 
   .journey-index {
@@ -952,10 +955,8 @@ li {
     padding: 1rem !important;
   }
 
-  .hero,
-  .hero .carousel-inner,
-  .hero .carousel-item {
-    min-height: 22rem;
+  .hero {
+    height: 31rem;
   }
 
   .hero .carousel-item > .d-flex > div {
