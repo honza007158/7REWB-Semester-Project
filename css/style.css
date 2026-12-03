@@ -85,8 +85,7 @@ h5 {
   letter-spacing: -0.015em;
 }
 
-p,
-li {
+p {
   max-width: 72ch;
 }
 
@@ -263,9 +262,6 @@ li {
 .hero .carousel-item {
   overflow: hidden;
   border-radius: 0.45rem;
-}
-
-.hero .carousel-item {
   background:
     linear-gradient(140deg, #111216 0%, #111216 68%, #14151a 100%);
 }
@@ -291,6 +287,8 @@ li {
 .hero .carousel-item > .d-flex {
   position: relative;
   z-index: 2;
+  justify-content: flex-start !important;
+  text-align: left !important;
 }
 
 .hero .carousel-item::after {
@@ -302,11 +300,6 @@ li {
   height: 0.35rem;
   background: var(--emberglass);
   content: "";
-}
-
-.hero .carousel-item > .d-flex {
-  justify-content: flex-start !important;
-  text-align: left !important;
 }
 
 .hero .carousel-item > .d-flex > div {
@@ -358,6 +351,7 @@ li {
   height: 2.5rem;
   border: 1px solid var(--field-rule);
   border-radius: 50%;
+  background: #08090cc8;
   opacity: 0.9;
 }
 
@@ -387,11 +381,13 @@ li {
 
 .journey-list {
   list-style: none;
+  width: 100%;
   margin: 0;
   padding: 0;
 }
 
 .journey-list li {
+  width: 100%;
   border-top: 1px solid var(--field-rule);
   padding-block: 0.35rem;
 }
@@ -401,6 +397,7 @@ li {
   grid-template-columns: 2.5rem 1fr auto;
   align-items: center;
   gap: 0.75rem;
+  width: 100%;
   min-height: 4.1rem;
   color: var(--field-paper);
   text-decoration: none;
@@ -425,6 +422,7 @@ li {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
+  width: 100%;
   margin-top: 1.5rem;
   padding: 1rem 1.2rem;
   border-radius: 0.5rem;
@@ -657,6 +655,16 @@ li {
 
 .field-site .table-responsive {
   border-top: 1px solid var(--field-rule);
+}
+
+.field-site .table-responsive:has(.dt-container) {
+  overflow-x: visible;
+  padding-top: 1rem;
+}
+
+.field-site .dt-container .dt-layout-table {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .field-site .form-control,
@@ -963,7 +971,12 @@ li {
   }
 
   .hero {
-    height: clamp(27rem, 51vw, 32rem);
+    height: auto;
+    min-height: clamp(26rem, 52vw, 32rem);
+  }
+
+  .hero .carousel-item > .d-flex > div {
+    padding-bottom: 4.75rem !important;
   }
 
   .journey-index {
@@ -1010,6 +1023,11 @@ li {
     padding-block: 2.7rem;
   }
 
+  .field-site .nav-tabs {
+    border-bottom: 0;
+    margin-bottom: 0.75rem;
+  }
+
   .field-site .nav-tabs .nav-item {
     flex: 1 1 45%;
   }
@@ -1017,18 +1035,27 @@ li {
   .field-site .nav-tabs .nav-link {
     width: 100%;
     min-height: 2.75rem;
+    border-color: var(--field-rule);
+    border-radius: 0.4rem;
+  }
+
+  .field-site .nav-tabs .nav-link.active {
+    border-color: var(--ember-apricot);
+    background: var(--field-raised);
   }
 
   .field-site .tab-content {
-    padding: 1rem !important;
+    border-top: 1px solid var(--field-rule) !important;
+    border-radius: 0.6rem;
+    padding: 1.25rem !important;
   }
 
   .hero {
-    height: 31rem;
+    min-height: 28rem;
   }
 
   .hero .carousel-item > .d-flex > div {
-    padding: 2rem 1.4rem 4rem !important;
+    padding: 2rem 1.4rem 4.75rem !important;
   }
 
   .hero .carousel-item::before {
@@ -1037,7 +1064,7 @@ li {
 
   .hero .carousel-item h1,
   .hero .carousel-item h2 {
-    font-size: clamp(2.8rem, 13vw, 4rem);
+    font-size: clamp(2.6rem, 12vw, 3.8rem);
   }
 
   .hero .carousel-indicators {
